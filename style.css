@@ -1,0 +1,180 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f5f8;
+    color: #263445;
+}
+
+header {
+    background: #263d59;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin-bottom: 8px;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 25px auto;
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 22px;
+}
+
+.stat {
+    background: white;
+    padding: 22px;
+    border-radius: 8px;
+    text-align: center;
+    border-left: 5px solid #3976a8;
+    box-shadow: 0 2px 8px #00000010;
+}
+
+.stat h3 {
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.stat p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #3976a8;
+}
+
+.panel {
+    background: white;
+    padding: 22px;
+    margin-bottom: 22px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #00000010;
+}
+
+.panel h2 {
+    margin-bottom: 18px;
+    color: #263d59;
+}
+
+form {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+input, select {
+    padding: 12px;
+    border: 1px solid #ccd3dc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+form input {
+    flex: 1;
+    min-width: 150px;
+}
+
+.tools {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.tools input {
+    flex: 1;
+}
+
+button {
+    background: #3976a8;
+    color: white;
+    padding: 11px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #28577f;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+th, td {
+    padding: 13px;
+    border-bottom: 1px solid #e1e5eb;
+    text-align: left;
+}
+
+th {
+    background: #eaf0f6;
+}
+
+tr:hover {
+    background: #f6f8fb;
+}
+
+.edit-btn {
+    background: #d18b28;
+    margin-right: 5px;
+}
+
+.delete-btn {
+    background: #c44747;
+}
+
+.file-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+#resetBtn {
+    background: #687583;
+}
+
+#message {
+    margin-top: 15px;
+    color: #26734d;
+    font-size: 14px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #657386;
+}
+
+@media (max-width: 650px) {
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    form, .tools {
+        flex-direction: column;
+    }
+
+    form input {
+        width: 100%;
+    }
+}
