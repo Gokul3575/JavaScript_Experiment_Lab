@@ -109,7 +109,7 @@ The application can be published using GitHub Pages.
 
 ### Live Website
 
-https://gokul3575.github.io/javascript-experiment-lab/
+ https://gokul3575.github.io/JavaScript_Experiment_Lab/
 
 ## 10. Data Storage
 
